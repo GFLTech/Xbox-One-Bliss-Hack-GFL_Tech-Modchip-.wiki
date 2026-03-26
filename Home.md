@@ -5,7 +5,6 @@ First we need to give credit where it is due. "Markus 'doom' Gaasedelen" Thank y
 Bliss Hack Modchip Project - Xbox One
 Brought to you by [GFL_Tech](http://www.youtube.com/@GFL_Tech)
 
-Overview
 Welcome to the official repository tracking the hardware development of the Bliss Hack Modchip for the Xbox One. After 12 years of locked-down security, the Xbox One has finally been cracked via the "Bliss" exploit. An official mod chip has not been made or worked on. This page is an attempt at taking a swing at the project so that we can archive and preserve this console in an age of digital content and subscriptions. Follow us here and on Youtube for updates and progress. This repository is the central hub for the open-source hardware modchip being designed by GFL_Tech. Our goal is to translate this complex software/hardware exploit into a reliable, easy-to-install hardware solution for the retro and homebrew community.
 
 Disclaimer
