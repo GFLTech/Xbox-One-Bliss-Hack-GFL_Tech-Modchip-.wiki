@@ -13,7 +13,7 @@ This project is strictly for educational, homebrew, and archival purposes. Modif
 
 Current Progress: Planning
 
-[x] Understanding the hack (Roadmap for prototype)
+[x] Understanding the hack (Roadmap for prototype Github)
 
 [] Unbox a Day One Edition Xbox One (2013 Test subject)
 
